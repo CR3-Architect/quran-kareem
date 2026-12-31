@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Legacy Auto Backup rules for API 24–30 (mirrors data_extraction_rules.xml). -->
+<full-backup-content>
+    <include domain="database" path="local_state.db" />
+    <include domain="database" path="local_state.db-wal" />
+    <include domain="database" path="local_state.db-shm" />
+    <include domain="file" path="datastore/" />
+
+    <exclude domain="database" path="quran_base.db" />
+    <exclude domain="file" path="packs/" />
+    <exclude domain="file" path="audio_cache/" />
+</full-backup-content>

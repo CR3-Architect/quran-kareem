@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 12+ Auto Backup & Device Transfer rules.
+     Includes ONLY local_state.db (+ WAL/SHM if present) and DataStore preferences.
+     Excludes bundled quran_base.db, downloaded content packs, and audio cache. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <include domain="database" path="local_state.db" />
+        <include domain="database" path="local_state.db-wal" />
+        <include domain="database" path="local_state.db-shm" />
+        <include domain="file" path="datastore/" />
+
+        <exclude domain="database" path="quran_base.db" />
+        <exclude domain="database" path="quran_base.db-wal" />
+        <exclude domain="database" path="quran_base.db-shm" />
+        <exclude domain="file" path="packs/" />
+        <exclude domain="file" path="audio_cache/" />
+    </cloud-backup>
+
+    <device-transfer>
+        <include domain="database" path="local_state.db" />
+        <include domain="database" path="local_state.db-wal" />
+        <include domain="database" path="local_state.db-shm" />
+        <include domain="file" path="datastore/" />
+
+        <exclude domain="database" path="quran_base.db" />
+        <exclude domain="file" path="packs/" />
+        <exclude domain="file" path="audio_cache/" />
+    </device-transfer>
+</data-extraction-rules>

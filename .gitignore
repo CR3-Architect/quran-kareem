@@ -1,0 +1,32 @@
+# Gradle & build outputs
+.gradle/
+.kotlin/
+build/
+app/build/
+*/build/
+.cxx/
+captures/
+*.hprof
+*.log
+
+# Local IDE & SDK configuration
+.idea/
+*.iml
+local.properties
+.DS_Store
+Thumbs.db
+
+# Signing keys, secrets & built binaries
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.pepk
+pass.txt
+*.apk
+*.aab
+*.ap_
+*.dex
+google-services.json
+.env
+.env.*

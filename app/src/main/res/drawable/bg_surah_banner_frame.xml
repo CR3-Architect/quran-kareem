@@ -1,0 +1,38 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="72dp"
+    android:viewportWidth="360"
+    android:viewportHeight="72">
+    <!-- Single tintable ornamental Surah Title Header Banner frame (zero heavy PNGs) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M24,6 L336,6 Q344,6 344,14 L344,24 L354,36 L344,48 L344,58 Q344,66 336,66 L24,66 Q16,66 16,58 L16,48 L6,36 L16,24 L16,14 Q16,6 24,6 Z"
+        android:strokeWidth="2.2"
+        android:strokeColor="#FFFFFF" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M28,11 L332,11 Q338,11 338,17 L338,26 L346,36 L338,46 L338,55 Q338,61 332,61 L28,61 Q22,61 22,55 L22,46 L14,36 L22,26 L22,17 Q22,11 28,11 Z"
+        android:strokeAlpha="0.55"
+        android:strokeWidth="1"
+        android:strokeColor="#FFFFFF" />
+    <!-- Left geometric medallion -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.22"
+        android:pathData="M36,24 L48,36 L36,48 L24,36 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M36,27 L45,36 L36,45 L27,36 Z"
+        android:strokeWidth="1.2"
+        android:strokeColor="#FFFFFF" />
+    <!-- Right geometric medallion -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.22"
+        android:pathData="M324,24 L336,36 L324,48 L312,36 Z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M324,27 L333,36 L324,45 L315,36 Z"
+        android:strokeWidth="1.2"
+        android:strokeColor="#FFFFFF" />
+</vector>
